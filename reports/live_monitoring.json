@@ -1,0 +1,83 @@
+{
+  "cumulative": [
+    {
+      "model_version": "2026.11-v1",
+      "model": "cold50",
+      "settled_draws": 1,
+      "matches": 0,
+      "expected_matches": 0.9423076923076923,
+      "mean_excess_vs_fair": -0.9423076923076923,
+      "paired_random_draws": 1,
+      "mean_difference_vs_seeded_random": -1.0
+    },
+    {
+      "model_version": "2026.11-v1",
+      "model": "hot50",
+      "settled_draws": 1,
+      "matches": 1,
+      "expected_matches": 0.9423076923076923,
+      "mean_excess_vs_fair": 0.05769230769230771,
+      "paired_random_draws": 1,
+      "mean_difference_vs_seeded_random": 0.0
+    },
+    {
+      "model_version": "2026.11-v1",
+      "model": "hybrid",
+      "settled_draws": 1,
+      "matches": 1,
+      "expected_matches": 0.9423076923076923,
+      "mean_excess_vs_fair": 0.05769230769230771,
+      "paired_random_draws": 1,
+      "mean_difference_vs_seeded_random": 0.0
+    },
+    {
+      "model_version": "2026.11-v1",
+      "model": "overdue",
+      "settled_draws": 1,
+      "matches": 1,
+      "expected_matches": 0.9423076923076923,
+      "mean_excess_vs_fair": 0.05769230769230771,
+      "paired_random_draws": 1,
+      "mean_difference_vs_seeded_random": 0.0
+    },
+    {
+      "model_version": "2026.11-v1",
+      "model": "pairs150",
+      "settled_draws": 1,
+      "matches": 1,
+      "expected_matches": 0.9423076923076923,
+      "mean_excess_vs_fair": 0.05769230769230771,
+      "paired_random_draws": 1,
+      "mean_difference_vs_seeded_random": 0.0
+    },
+    {
+      "model_version": "2026.11-v1",
+      "model": "random",
+      "settled_draws": 1,
+      "matches": 1,
+      "expected_matches": 0.9423076923076923,
+      "mean_excess_vs_fair": 0.05769230769230771,
+      "paired_random_draws": 1,
+      "mean_difference_vs_seeded_random": 0.0
+    },
+    {
+      "model_version": "2026.11-v1",
+      "model": "repeat",
+      "settled_draws": 1,
+      "matches": 1,
+      "expected_matches": 0.9423076923076923,
+      "mean_excess_vs_fair": 0.05769230769230771,
+      "paired_random_draws": 1,
+      "mean_difference_vs_seeded_random": 0.0
+    }
+  ],
+  "protocol": {
+    "start": "2026-12-08",
+    "version": "2026.12-v3",
+    "block_size": 100,
+    "method": "Fixed consecutive blocks; no interim tests; Holm across models and tails, with alpha spending across blocks.",
+    "blocks": [],
+    "promotion": "Requires prospective improvement, separate replication, and calibration for probability forecasts.",
+    "independently_validated_advantage": false
+  }
+}

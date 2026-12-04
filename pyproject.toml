@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lotto-max-monitor"
+version = "0.1.0"
+description = "Transparent Lotto Max historical monitoring, selections and no-lookahead backtesting"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.40,<2"]
+
+[tool.setuptools.packages.find]
+include = ["lotto_monitor*"]

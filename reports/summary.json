@@ -1,0 +1,328 @@
+{
+  "disclaimer": "Patterns do not establish better odds; tests are descriptive and not a profit forecast.",
+  "model_version": "2026.12-v3",
+  "first_test_date": "2023-02-03",
+  "last_test_date": "2026-12-01",
+  "test_draws": 400,
+  "selection_pool_size": 52,
+  "historical_draws": 1292,
+  "expected_matches_any_fixed_model": 389.4746153846154,
+  "expected_three_or_more": 18.77522312195613,
+  "standard_deviation_hits": 17.160850576720645,
+  "p_value_method": "One-sided convolution of draw-specific hypergeometric nulls; Holm across model tests.",
+  "interval_method": "Pointwise 95% Hoeffding intervals for average conditional excess vs fair expectation.",
+  "expected_match_histogram": [
+    130.15683780685765,
+    170.8264275064871,
+    80.24151156469911,
+    17.011693342164175,
+    1.6887330897050927,
+    0.07363161176310765,
+    0.001161243664644655,
+    3.8346591102753696e-06
+  ],
+  "era_performance": {
+    "50": {
+      "random": {
+        "draws": 333,
+        "mean_matches": 0.993993993993994,
+        "mean_excess_vs_fair": 0.013993993993994036,
+        "mean_difference_vs_seeded_random": 0.0
+      },
+      "repeat": {
+        "draws": 333,
+        "mean_matches": 1.009009009009009,
+        "mean_excess_vs_fair": 0.029009009009008935,
+        "mean_difference_vs_seeded_random": 0.015015015015015015
+      },
+      "hot50": {
+        "draws": 333,
+        "mean_matches": 0.9129129129129129,
+        "mean_excess_vs_fair": -0.0670870870870871,
+        "mean_difference_vs_seeded_random": -0.08108108108108109
+      },
+      "cold50": {
+        "draws": 333,
+        "mean_matches": 0.96996996996997,
+        "mean_excess_vs_fair": -0.010030030030030002,
+        "mean_difference_vs_seeded_random": -0.024024024024024024
+      },
+      "overdue": {
+        "draws": 333,
+        "mean_matches": 0.987987987987988,
+        "mean_excess_vs_fair": 0.007987987987988054,
+        "mean_difference_vs_seeded_random": -0.006006006006006006
+      },
+      "pairs150": {
+        "draws": 333,
+        "mean_matches": 0.9129129129129129,
+        "mean_excess_vs_fair": -0.0670870870870871,
+        "mean_difference_vs_seeded_random": -0.08108108108108109
+      },
+      "hybrid": {
+        "draws": 333,
+        "mean_matches": 0.8708708708708709,
+        "mean_excess_vs_fair": -0.10912912912912909,
+        "mean_difference_vs_seeded_random": -0.12312312312312312
+      }
+    },
+    "52": {
+      "random": {
+        "draws": 67,
+        "mean_matches": 0.9402985074626866,
+        "mean_excess_vs_fair": -0.0020091848450056737,
+        "mean_difference_vs_seeded_random": 0.0
+      },
+      "repeat": {
+        "draws": 67,
+        "mean_matches": 1.0597014925373134,
+        "mean_excess_vs_fair": 0.11739380022962109,
+        "mean_difference_vs_seeded_random": 0.11940298507462686
+      },
+      "hot50": {
+        "draws": 67,
+        "mean_matches": 0.8805970149253731,
+        "mean_excess_vs_fair": -0.06171067738231917,
+        "mean_difference_vs_seeded_random": -0.05970149253731343
+      },
+      "cold50": {
+        "draws": 67,
+        "mean_matches": 0.8805970149253731,
+        "mean_excess_vs_fair": -0.06171067738231917,
+        "mean_difference_vs_seeded_random": -0.05970149253731343
+      },
+      "overdue": {
+        "draws": 67,
+        "mean_matches": 0.9850746268656716,
+        "mean_excess_vs_fair": 0.04276693455797931,
+        "mean_difference_vs_seeded_random": 0.04477611940298507
+      },
+      "pairs150": {
+        "draws": 67,
+        "mean_matches": 0.9701492537313433,
+        "mean_excess_vs_fair": 0.027841561423651018,
+        "mean_difference_vs_seeded_random": 0.029850746268656716
+      },
+      "hybrid": {
+        "draws": 67,
+        "mean_matches": 0.8805970149253731,
+        "mean_excess_vs_fair": -0.06171067738231917,
+        "mean_difference_vs_seeded_random": -0.05970149253731343
+      }
+    }
+  },
+  "independently_validated_advantage": false,
+  "retrospective_threshold_crossed": false,
+  "models": [
+    {
+      "model": "repeat",
+      "matches": 407,
+      "average_matches": 1.0175,
+      "three_or_more": 20,
+      "five_or_more": 0,
+      "z_score": 1.0212421894261157,
+      "p_value_one_sided_approx": 0.15356985417666263,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        123,
+        167,
+        90,
+        20,
+        0,
+        0,
+        0,
+        0
+      ],
+      "label": "Repeat previous draw",
+      "p_value_one_sided_exact": 0.16053807031724465,
+      "p_value_holm": 1.0,
+      "mean_excess_vs_fair": 0.04381346153846152,
+      "mean_excess_interval_95": [
+        -0.4315220689707553,
+        0.5191489920476784
+      ],
+      "mean_difference_vs_seeded_random": 0.0325,
+      "classification": "No demonstrated predictive advantage"
+    },
+    {
+      "model": "overdue",
+      "matches": 395,
+      "average_matches": 0.9875,
+      "three_or_more": 19,
+      "five_or_more": 0,
+      "z_score": 0.3219761509304211,
+      "p_value_one_sided_approx": 0.37373538101586445,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        123,
+        178,
+        80,
+        19,
+        0,
+        0,
+        0,
+        0
+      ],
+      "label": "Longest absent eligible numbers",
+      "p_value_one_sided_exact": 0.38298602131371706,
+      "p_value_holm": 1.0,
+      "mean_excess_vs_fair": 0.013813461538461524,
+      "mean_excess_interval_95": [
+        -0.4615220689707553,
+        0.48914899204767837
+      ],
+      "mean_difference_vs_seeded_random": 0.0025,
+      "classification": "No demonstrated predictive advantage"
+    },
+    {
+      "model": "random",
+      "matches": 394,
+      "average_matches": 0.985,
+      "three_or_more": 19,
+      "five_or_more": 0,
+      "z_score": 0.26370398105577986,
+      "p_value_one_sided_approx": 0.3960040138271868,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        121,
+        186,
+        74,
+        16,
+        3,
+        0,
+        0,
+        0
+      ],
+      "label": "Reproducible random baseline",
+      "p_value_one_sided_exact": 0.40534386704861997,
+      "p_value_holm": 1.0,
+      "mean_excess_vs_fair": 0.011313461538461524,
+      "mean_excess_interval_95": [
+        -0.4640220689707553,
+        0.48664899204767836
+      ],
+      "mean_difference_vs_seeded_random": 0.0,
+      "classification": "Validated fair control"
+    },
+    {
+      "model": "cold50",
+      "matches": 382,
+      "average_matches": 0.955,
+      "three_or_more": 17,
+      "five_or_more": 0,
+      "z_score": -0.43556205743991466,
+      "p_value_one_sided_approx": 0.6684227476727848,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        126,
+        184,
+        73,
+        16,
+        1,
+        0,
+        0,
+        0
+      ],
+      "label": "Least frequent in 50 draws",
+      "p_value_one_sided_exact": 0.6774406825677479,
+      "p_value_holm": 1.0,
+      "mean_excess_vs_fair": -0.018686538461538477,
+      "mean_excess_interval_95": [
+        -0.4940220689707553,
+        0.4566489920476784
+      ],
+      "mean_difference_vs_seeded_random": -0.03,
+      "classification": "No demonstrated predictive advantage"
+    },
+    {
+      "model": "pairs150",
+      "matches": 369,
+      "average_matches": 0.9225,
+      "three_or_more": 16,
+      "five_or_more": 0,
+      "z_score": -1.1931002658102505,
+      "p_value_one_sided_approx": 0.8835849462809704,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        146,
+        156,
+        82,
+        15,
+        1,
+        0,
+        0,
+        0
+      ],
+      "label": "Historical co-occurring pairs",
+      "p_value_one_sided_exact": 0.8897090260963407,
+      "p_value_holm": 1.0,
+      "mean_excess_vs_fair": -0.05118653846153848,
+      "mean_excess_interval_95": [
+        -0.5265220689707553,
+        0.42414899204767836
+      ],
+      "mean_difference_vs_seeded_random": -0.0625,
+      "classification": "No demonstrated predictive advantage"
+    },
+    {
+      "model": "hot50",
+      "matches": 363,
+      "average_matches": 0.9075,
+      "three_or_more": 12,
+      "five_or_more": 0,
+      "z_score": -1.5427332850580977,
+      "p_value_one_sided_approx": 0.9385522488013622,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        138,
+        175,
+        75,
+        10,
+        2,
+        0,
+        0,
+        0
+      ],
+      "label": "Most frequent in 50 draws",
+      "p_value_one_sided_exact": 0.9429442883574527,
+      "p_value_holm": 1.0,
+      "mean_excess_vs_fair": -0.06618653846153848,
+      "mean_excess_interval_95": [
+        -0.5415220689707553,
+        0.40914899204767835
+      ],
+      "mean_difference_vs_seeded_random": -0.0775,
+      "classification": "No demonstrated predictive advantage"
+    },
+    {
+      "model": "hybrid",
+      "matches": 349,
+      "average_matches": 0.8725,
+      "three_or_more": 11,
+      "five_or_more": 0,
+      "z_score": -2.3585436633030747,
+      "p_value_one_sided_approx": 0.9908265993458504,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        146,
+        172,
+        71,
+        9,
+        2,
+        0,
+        0,
+        0
+      ],
+      "label": "Frequency + pairs (experimental)",
+      "p_value_one_sided_exact": 0.9921087227954518,
+      "p_value_holm": 1.0,
+      "mean_excess_vs_fair": -0.10118653846153848,
+      "mean_excess_interval_95": [
+        -0.5765220689707553,
+        0.3741489920476784
+      ],
+      "mean_difference_vs_seeded_random": -0.1125,
+      "classification": "No demonstrated predictive advantage"
+    }
+  ]
+}

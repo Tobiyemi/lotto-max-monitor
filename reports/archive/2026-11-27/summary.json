@@ -1,0 +1,164 @@
+{
+  "disclaimer": "Patterns do not establish better odds; tests are descriptive and not a profit forecast.",
+  "model_version": "2026.12-v3",
+  "first_test_date": "2023-01-31",
+  "last_test_date": "2026-11-27",
+  "test_draws": 400,
+  "selection_pool_size": 52,
+  "historical_draws": 1291,
+  "expected_matches_any_fixed_model": 389.5123076923077,
+  "expected_three_or_more": 18.780134486597728,
+  "standard_deviation_hits": 17.161435553011497,
+  "p_value_method": "Normal approximation to the hypergeometric total; one-sided, Bonferroni across tested models",
+  "independently_validated_advantage": false,
+  "retrospective_threshold_crossed": false,
+  "models": [
+    {
+      "model": "repeat",
+      "matches": 406,
+      "average_matches": 1.015,
+      "three_or_more": 20,
+      "five_or_more": 0,
+      "z_score": 0.9607408574161536,
+      "p_value_one_sided_approx": 0.16834124118941227,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        124,
+        166,
+        90,
+        20,
+        0,
+        0,
+        0,
+        0
+      ],
+      "label": "Repeat previous draw"
+    },
+    {
+      "model": "random",
+      "matches": 395,
+      "average_matches": 0.9875,
+      "three_or_more": 19,
+      "five_or_more": 0,
+      "z_score": 0.31976883814532314,
+      "p_value_one_sided_approx": 0.3745717859159923,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        120,
+        187,
+        74,
+        16,
+        3,
+        0,
+        0,
+        0
+      ],
+      "label": "Reproducible random baseline"
+    },
+    {
+      "model": "overdue",
+      "matches": 395,
+      "average_matches": 0.9875,
+      "three_or_more": 19,
+      "five_or_more": 0,
+      "z_score": 0.31976883814532314,
+      "p_value_one_sided_approx": 0.3745717859159923,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        123,
+        178,
+        80,
+        19,
+        0,
+        0,
+        0,
+        0
+      ],
+      "label": "Longest absent eligible numbers"
+    },
+    {
+      "model": "cold50",
+      "matches": 383,
+      "average_matches": 0.9575,
+      "three_or_more": 17,
+      "five_or_more": 0,
+      "z_score": -0.3794733646955828,
+      "p_value_one_sided_approx": 0.6478318101375127,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        125,
+        185,
+        73,
+        16,
+        1,
+        0,
+        0,
+        0
+      ],
+      "label": "Least frequent in 50 draws"
+    },
+    {
+      "model": "pairs150",
+      "matches": 369,
+      "average_matches": 0.9225,
+      "three_or_more": 16,
+      "five_or_more": 0,
+      "z_score": -1.1952559346766398,
+      "p_value_one_sided_approx": 0.8840064747068405,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        146,
+        156,
+        82,
+        15,
+        1,
+        0,
+        0,
+        0
+      ],
+      "label": "Historical co-occurring pairs"
+    },
+    {
+      "model": "hot50",
+      "matches": 364,
+      "average_matches": 0.91,
+      "three_or_more": 12,
+      "five_or_more": 0,
+      "z_score": -1.4866068525270173,
+      "p_value_one_sided_approx": 0.9314406615460089,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        138,
+        174,
+        76,
+        10,
+        2,
+        0,
+        0,
+        0
+      ],
+      "label": "Most frequent in 50 draws"
+    },
+    {
+      "model": "hybrid",
+      "matches": 349,
+      "average_matches": 0.8725,
+      "three_or_more": 11,
+      "five_or_more": 0,
+      "z_score": -2.3606596060781495,
+      "p_value_one_sided_approx": 0.9908787667641958,
+      "p_value_bonferroni_approx": 1.0,
+      "match_histogram": [
+        146,
+        172,
+        71,
+        9,
+        2,
+        0,
+        0,
+        0
+      ],
+      "label": "Frequency + pairs (experimental)"
+    }
+  ]
+}
